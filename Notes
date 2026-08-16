@@ -1,0 +1,7 @@
+use this prompt when opening every new chat window:
+
+Let's continue development. Review the original requirements in @PROJECT HANDOFF — PREMIUM PHOTOGRAPHER WEBSITE.md and read @PROGRESS.md to see exactly what we completed in the last session.
+
+We will be doing multiple tasks in this chat. At the end of every task or major change, automatically update PROGRESS.md with a summary of what was built, what files were changed, and what decisions were made.
+
+##########################################################################################
